@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#eff6ff"/>
+  <rect x="24" y="24" width="352" height="192" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="24" y="24" width="352" height="36" rx="10" fill="#1e3a8a"/>
+  <circle cx="46" cy="42" r="6" fill="#f87171"/>
+  <circle cx="66" cy="42" r="6" fill="#fbbf24"/>
+  <circle cx="86" cy="42" r="6" fill="#34d399"/>
+  <text x="200" y="108" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Campus Study Planner</text>
+  <rect x="70" y="130" width="260" height="14" rx="4" fill="#dbeafe"/>
+  <rect x="70" y="154" width="200" height="14" rx="4" fill="#bfdbfe"/>
+  <rect x="70" y="178" width="140" height="14" rx="4" fill="#93c5fd"/>
+</svg>

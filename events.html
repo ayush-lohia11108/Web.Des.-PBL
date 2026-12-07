@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIET Coding Club | Events</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">NIET Coding Club</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="menu-btn">&#9776;</label>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html" class="active">Events</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="join.html">Join Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Club Events</h1>
+      <p>Use the category filter below to browse upcoming and past workshops, hackathons, and tech talks.</p>
+
+      <input type="radio" name="event-filter" id="filter-all" class="filter-radio" checked>
+      <input type="radio" name="event-filter" id="filter-workshops" class="filter-radio">
+      <input type="radio" name="event-filter" id="filter-hackathons" class="filter-radio">
+      <input type="radio" name="event-filter" id="filter-talks" class="filter-radio">
+
+      <div class="filter-controls">
+        <label for="filter-all" class="filter-label">All</label>
+        <label for="filter-workshops" class="filter-label">Workshops</label>
+        <label for="filter-hackathons" class="filter-label">Hackathons</label>
+        <label for="filter-talks" class="filter-label">Talks</label>
+      </div>
+
+      <div class="card-grid events-grid">
+        <article class="card event-card cat-workshops">
+          <span class="badge">Workshops</span>
+          <h3>HTML5 &amp; Semantic Web</h3>
+          <p><strong>Date:</strong> 15-11-2026</p>
+          <p><strong>Venue:</strong> Block B, Lab 204</p>
+          <p>Hands-on session on building structured, accessible web pages using semantic HTML tags.</p>
+        </article>
+
+        <article class="card event-card cat-hackathons">
+          <span class="badge">Hackathons</span>
+          <h3>Campus Web Sprint</h3>
+          <p><strong>Date:</strong> 28-11-2026</p>
+          <p><strong>Venue:</strong> Main Auditorium</p>
+          <p>A 6-hour team challenge to design and deploy a responsive static website for campus clubs.</p>
+        </article>
+
+        <article class="card event-card cat-talks">
+          <span class="badge">Talks</span>
+          <h3>Intro to AI &amp; ML Careers</h3>
+          <p><strong>Date:</strong> 04-12-2026</p>
+          <p><strong>Venue:</strong> Seminar Hall 1</p>
+          <p>Senior students share roadmaps on building projects, internships, and core CS fundamentals.</p>
+        </article>
+
+        <article class="card event-card cat-workshops">
+          <span class="badge">Workshops</span>
+          <h3>CSS Flexbox &amp; Grid</h3>
+          <p><strong>Date:</strong> 12-12-2026</p>
+          <p><strong>Venue:</strong> Block B, Lab 201</p>
+          <p>Learn modern responsive page layouts and mobile-friendly navigation without frameworks.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>NIET Coding Club (Team B11)</strong>
+        <address>
+          NIET Greater Noida, Knowledge Park II, Greater Noida, UP<br>
+          Email: <a href="mailto:codingclub@niet.co.in">codingclub@niet.co.in</a>
+        </address>
+      </div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="join.html">Join Us</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>

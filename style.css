@@ -1,0 +1,389 @@
+/* Coding Club Website - Shared Stylesheet (Team B11, NIET Greater Noida) */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #1f2937;
+  background-color: #f8fafc;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Sticky Header & Navigation Bar */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background-color: #0f172a;
+  color: #ffffff;
+  border-bottom: 3px solid #2563eb;
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.brand:hover {
+  color: #93c5fd;
+  text-decoration: none;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #ffffff;
+  padding: 4px 8px;
+  border: 1px solid #475569;
+  border-radius: 4px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 18px;
+}
+
+nav a {
+  color: #e2e8f0;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Main Content Container */
+main {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 28px 20px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #0f172a;
+}
+
+h2 {
+  font-size: 1.45rem;
+  margin-bottom: 14px;
+  color: #1e3a8a;
+  border-bottom: 2px solid #cbd5e1;
+  padding-bottom: 6px;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #ffffff;
+  padding: 44px 28px;
+  border-radius: 8px;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #ffffff;
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 680px;
+  margin: 0 auto 20px auto;
+  color: #e2e8f0;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #1e3a8a;
+  font-weight: bold;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn:hover {
+  background-color: #dbeafe;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+/* Cards & Grid Layouts */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 18px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background-color: #dbeafe;
+  color: #1e40af;
+  margin-bottom: 8px;
+}
+
+/* CSS Radio-Button Event Filter */
+.filter-controls {
+  margin-bottom: 18px;
+}
+
+.filter-radio {
+  display: none;
+}
+
+.filter-label {
+  display: inline-block;
+  padding: 7px 14px;
+  margin: 0 6px 8px 0;
+  background-color: #e2e8f0;
+  color: #1e293b;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.filter-label:hover {
+  background-color: #cbd5e1;
+}
+
+#filter-all:checked ~ .filter-controls label[for="filter-all"],
+#filter-workshops:checked ~ .filter-controls label[for="filter-workshops"],
+#filter-hackathons:checked ~ .filter-controls label[for="filter-hackathons"],
+#filter-talks:checked ~ .filter-controls label[for="filter-talks"] {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+#filter-workshops:checked ~ .events-grid .event-card:not(.cat-workshops),
+#filter-hackathons:checked ~ .events-grid .event-card:not(.cat-hackathons),
+#filter-talks:checked ~ .events-grid .event-card:not(.cat-talks) {
+  display: none;
+}
+
+/* Project Gallery */
+.project-card figure {
+  margin: 0;
+}
+
+.project-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  margin-bottom: 10px;
+  background-color: #f1f5f9;
+}
+
+.project-card figcaption {
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+/* Resources Table */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+}
+
+thead {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+/* Join Us Form */
+.form-box {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 24px;
+  max-width: 620px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #1e293b;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid #2563eb;
+  border-color: #2563eb;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  padding: 24px 20px;
+  margin-top: 40px;
+}
+
+.footer-inner {
+  max-width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.site-footer a {
+  color: #93c5fd;
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+address {
+  font-style: normal;
+  font-size: 0.95rem;
+}
+
+/* Responsive Media Queries (Tablet & Mobile) */
+@media (max-width: 850px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .menu-toggle:checked ~ nav {
+    display: block;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  nav a {
+    display: block;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+}
